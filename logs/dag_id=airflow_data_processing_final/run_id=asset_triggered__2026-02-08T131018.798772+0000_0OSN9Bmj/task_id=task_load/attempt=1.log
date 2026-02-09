@@ -1,0 +1,17 @@
+{"timestamp":"2026-02-08T13:10:21.109271Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-02-08T13:10:21.110186Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/data_processing_dag2.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-02-08T13:10:21.311916Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-02-08T13:10:21.312476Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-02-08T13:10:21.312702Z","level":"info","event":"Current task name:task_load","logger":"task.stdout"}
+{"timestamp":"2026-02-08T13:10:21.312929Z","level":"info","event":"Dag name:airflow_data_processing_final","logger":"task.stdout"}
+{"timestamp":"2026-02-08T13:10:21.757602Z","level":"error","event":"WARNING: Using incubator modules: jdk.incubator.vector","logger":"task.stderr"}
+{"timestamp":"2026-02-08T13:10:23.235709Z","level":"error","event":"Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties","logger":"task.stderr"}
+{"timestamp":"2026-02-08T13:10:23.236379Z","level":"error","event":"Setting default log level to \"WARN\".","logger":"task.stderr"}
+{"timestamp":"2026-02-08T13:10:23.236740Z","level":"error","event":"To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).","logger":"task.stderr"}
+{"timestamp":"2026-02-08T13:10:23.552776Z","level":"error","event":"26/02/08 13:10:23 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable","logger":"task.stderr"}
+{"timestamp":"2026-02-08T13:10:48.562375Z","level":"info","event":"Successfully uploaded 307134 rows to MongoDB!","logger":"task.stdout"}
+{"timestamp":"2026-02-08T13:10:49.111247Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":216}
+{"timestamp":"2026-02-08T13:10:49.132735Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-02-08T13:10:49.133260Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-02-08T13:10:49.133639Z","level":"info","event":"Task operator:<Task(PythonOperator): task_load>","logger":"task.stdout"}
+{"timestamp":"2026-02-08T13:10:49.992400Z","level":"error","event":"\r[Stage 1:>                                                        (0 + 12) / 13]\r\r                                                                                \r\r[Stage 2:>                                                        (0 + 12) / 13]\r\r[Stage 2:>                                                        (0 + 13) / 13]\r\r[Stage 2:====>                                                    (1 + 12) / 13]","logger":"task.stderr"}
